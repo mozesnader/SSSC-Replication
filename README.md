@@ -81,4 +81,3 @@ python -m pip install numpy scipy matplotlib
 python sssc_sim.py
 ```
 
-Video: https://www.youtube.com/watch?v=0ou74zetuW8
