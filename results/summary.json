@@ -1,0 +1,42 @@
+{
+  "events": [
+    {
+      "event_s": 0.3,
+      "kind": "load",
+      "settling_ms": 0.0,
+      "v2_min_pu": 0.9916,
+      "v2_max_pu": 1.0
+    },
+    {
+      "event_s": 0.8,
+      "kind": "grid",
+      "settling_ms": 22.28,
+      "v2_min_pu": 0.9514,
+      "v2_max_pu": 0.9909
+    },
+    {
+      "event_s": 1.2,
+      "kind": "grid",
+      "settling_ms": 39.7,
+      "v2_min_pu": 1.0,
+      "v2_max_pu": 1.0867
+    },
+    {
+      "event_s": 1.6,
+      "kind": "grid+load",
+      "settling_ms": 9.48,
+      "v2_min_pu": 0.9593,
+      "v2_max_pu": 1.0
+    }
+  ],
+  "dc_link_min_V": 699.89,
+  "dc_link_max_V": 700.11,
+  "v2_pu_min_after_0p2s": 0.9514,
+  "v2_pu_max_after_0p2s": 1.0867,
+  "uncompensated_v2_pu_min": 0.9261,
+  "uncompensated_v2_pu_max": 1.0236,
+  "max_sag_compensable_pct": {
+    "Nominal load": 5.4,
+    "Load +50 %": 4.6
+  }
+}
